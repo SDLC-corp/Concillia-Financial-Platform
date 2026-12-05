@@ -40,7 +40,6 @@ Close calendars, account reconciliation, bank transaction matching, maker-checke
 - [Security notes](#-security-notes)
 - [Troubleshooting](#-troubleshooting)
 - [Roadmap](#-roadmap)
-- [Contributing](#-contributing)
 
 ---
 
@@ -544,15 +543,6 @@ When `client/dist` exists, the API serves the SPA and falls back to `index.html`
 | **P2+** | ERP connectors (NetSuite, Workday, SAP S/4HANA, Oracle, Dynamics 365) · bank feeds · SSO (Entra ID, SAML, OAuth) and MFA · accrual and prepaid schedules · fixed-asset register · SOX module · industry packs (healthcare, public sector, higher ed, financial services) · spreadsheet migration tooling |
 
 See [CONCILLIA_MVP_SPEC.md](CONCILLIA_MVP_SPEC.md) for the full product scope.
-
----
-
-## 🤝 Contributing
-
-1. Create a branch from `main`: `git checkout -b feature/short-description`.
-2. Keep business rules on the server and add a test in `server/test/` for any new rule.
-3. Run `npm test` and `npm run build` before opening a pull request.
-4. Describe the user-facing change and any new endpoints in the PR.
 
 ---
 
